@@ -1,8 +1,8 @@
 {
-    "ema_fast": 3,
-    "ema_slow": 16,
-    "rsi_buy": 31,
-    "rsi_sell": 75,
+    "ema_fast": 4,
+    "ema_slow": 25,
+    "rsi_buy": 22,
+    "rsi_sell": 66,
     "score": 0,
     "trades": 0,
     "winrate": 0
