@@ -1,13 +1,13 @@
 {
-    "equity": 99630171,
-    "floating_pnl": -34162,
+    "equity": 100987575,
+    "floating_pnl": 57123,
     "open_positions": [
         {
             "stock": "BBRI.JK",
             "side": "SELL",
             "entry_price": 3310,
-            "current_price": 3375,
-            "pnl": 16269,
+            "current_price": 3346,
+            "pnl": 122613,
             "sl": 3343,
             "tp1": 3243
         }
